@@ -1,5 +1,5 @@
-👋 Hi there, I’m Loris!
+👋 Hi there, I’m [Loris](https://www.linkedin.com/in/l0ris/)!
 
-I am a security researcher.
+I do security research.
 
 Cheers!
